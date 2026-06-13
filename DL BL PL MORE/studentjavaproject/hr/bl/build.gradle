@@ -1,0 +1,4 @@
+apply plugin: 'java'
+dependencies {
+compileOnly files('../dl/dist/hr-dl-1.0.jar','../common/dist/hr-common.jar')
+}

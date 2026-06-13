@@ -1,0 +1,4 @@
+apply plugin: 'java'
+dependencies {
+compileOnly files('../netcommon/build/libs/netcommon.jar')
+}
